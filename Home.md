@@ -6,5 +6,6 @@
 ![tela_metodos](https://user-images.githubusercontent.com/104525346/165874828-7224b830-ba5b-49f5-b8cf-44bee03fb5ee.png)
 ![tela_pro](https://user-images.githubusercontent.com/104525346/165874833-589a8185-4a76-4359-9e5b-1accf161f9ce.png)
 ![tela_sobre](https://user-images.githubusercontent.com/104525346/165874841-482a2feb-6948-4929-9a0c-cc023e73cdbd.png)
+![imagem_2022-04-28_233228987](https://user-images.githubusercontent.com/104525346/165877103-f5452acb-c1a4-44d9-bded-831936cd36da.png)
 
 
