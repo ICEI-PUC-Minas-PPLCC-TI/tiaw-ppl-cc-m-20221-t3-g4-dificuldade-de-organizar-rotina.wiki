@@ -7,6 +7,7 @@
 ![tela_pro](https://user-images.githubusercontent.com/104525346/165874833-589a8185-4a76-4359-9e5b-1accf161f9ce.png)
 ![tela_sobre](https://user-images.githubusercontent.com/104525346/165874841-482a2feb-6948-4929-9a0c-cc023e73cdbd.png)
 ![imagem_2022-04-28_233228987](https://user-images.githubusercontent.com/104525346/165877103-f5452acb-c1a4-44d9-bded-831936cd36da.png)
-[Apresentação - T3 G4.pptx](https://github.com/ICEI-PUC-Minas-PPLCC-TI/tiaw-ppl-cc-m-20221-t3-g4-dificuldade-de-organizar-rotina/files/8587770/Apresentacao.-.T3.G4.pptx)
+[PPLCC-M_-_T3-G4_-_Dificuldade_em_organizar_a_rotina_4_1 (3).pdf](https://github.com/ICEI-PUC-Minas-PPLCC-TI/tiaw-ppl-cc-m-20221-t3-g4-dificuldade-de-organizar-rotina/files/8587786/PPLCC-M_-_T3-G4_-_Dificuldade_em_organizar_a_rotina_4_1.3.pdf)
+
 
 
